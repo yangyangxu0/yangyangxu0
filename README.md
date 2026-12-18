@@ -1,9 +1,9 @@
+# Yangyang Xu &nbsp; 徐洋洋
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/views-dark.svg">
   <img align="right" width="27%" src="./assets/views.svg" alt="Three cameras viewing the same point on a surface">
 </picture>
-
-# Yangyang Xu &nbsp; 徐洋洋
 
 I'm a postdoctoral researcher in the Department of Computer Science and Technology at **Tsinghua University**, working with [Prof. Jun Zhu](https://ml.cs.tsinghua.edu.cn/~jun/index.shtml). I received my Ph.D. from Wuhan University.
 
